@@ -1,4 +1,11 @@
 node_modules/
 .npm-cache/
 *.log
+.env
+.env.*
+*.local
+my-schedule-backup*.json
+my-schedule-before-restore*.json
+*.ics
+test-results/
 
